@@ -4,12 +4,19 @@
 A lot of improvements have been made to Bagger recently. Chief among them would be the ability to order your bag-info fields in the custom profiles to achieve consistency in metadata fields display. Others of note would be the addition of new profiles, the switch to use gradle as our build system, general code cleanup and closing of long standing bugs/issues, plus an upgrade to using at least Java version 1.7.
 
 ## Generic Accession Metadata Profile 
-A generic profile has been included in this version to facilitate accessions. Overall, it draws from five main categories of information to collect: records context, identity, integrity plus their physical and logical characteristics.
+A generic profile has been included in this version to facilitate accessions. Overall, it draws from five main categories of information to collect: records context, identity and integrity plus their physical and logical characteristics(1).
 The fields in these categories are not separated because of limitation in the code. However, they are as extensive as might be needed, particularly for manual accessions. And while very few fields are mandatory and need to be filled out (e.g. Accession/TransferNumber), the vast majority are simply optional, do not need data entry, or can be eliminated from screen view if not needed. This makes the generic profile applicable to most institutional circumstances.
 
 Drop-down menu were created to consistently help select and describe media (CD, DVD, etc.), Hash value types (MD5, SHA-1, etc.), classification (Records series), appraisal (content value to various agents), preservation stage (OAIS SIP, DIP, AIP, etc.) and more. 
 
+Following are two screenshots Bagger with the generic profile selected:
+Screenshot 1 of 2
 
+--->insert image here
+
+Screenshot 2 of 2
+ 
+--->insert image here
 
 
 ## How to download and use Bagger version <LATEST>
