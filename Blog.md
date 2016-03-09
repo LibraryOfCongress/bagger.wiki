@@ -10,7 +10,7 @@ The fields in these categories are not separated because of limitation in the co
 Drop-down menu were created to consistently help select and describe media (CD, DVD, etc.), Hash value types (MD5, SHA-1, etc.), classification (Records series), appraisal (content value to various agents), preservation stage (OAIS SIP, DIP, AIP, etc.) and more. 
 
 The justifications behind the metadata profile fields are three folds: 
-1. Ease of use and Understandable and consistent metadata fields
+1 Ease of use and Understandable and consistent metadata fields
 2. Adaptable to various institutional contexts and practices with optional fields, 
 3. Facilitation of metadata entry at the front end during ingest, and time saving on the backend when uploading these bags into records or preservation systems that comply with the BagIt specification (fields mapping will avoid the laborious re-keying of these metadata collected in the new system). 
 
