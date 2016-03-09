@@ -7,6 +7,9 @@ A lot of improvements have been made to Bagger recently. Chief among them would 
 A generic profile has been included in this version to facilitate accessions. Overall, it draws from five main categories of information to collect: records context, identity, integrity plus their physical and logical characteristics.
 The fields in these categories are not separated because of limitation in the code. However, they are as extensive as might be needed, particularly for manual accessions. And while very few fields are mandatory and need to be filled out (e.g. Accession/TransferNumber), the vast majority are simply optional, do not need data entry, or can be eliminated from screen view if not needed. This makes the generic profile applicable to most institutional circumstances.
 
+
+
+
 ## How to download and use Bagger version <LATEST>
 Whenever a new version of Bagger is released you can download it from our github repository [here](https://github.com/LibraryOfCongress/bagger/releases/latest). You can also watch our repository so that you are notified when there are new releases automatically.
 
@@ -24,11 +27,11 @@ We always welcome any feedback. Below are some recommended ways to provide feedb
 
 * These resources have influenced the profile creation:
 - All Digital Objects are Born Digital Objects , by Trevor Owens on; accessed 3/1/16
-http://blogs.loc.gov/digitalpreservation/2012/05/all-digital-objects-are-born-digital-objects/
+[http://blogs.loc.gov/digitalpreservation/2012/05/all-digital-objects-are-born-digital-objects/](http://blogs.loc.gov/digitalpreservation/2012/05/all-digital-objects-are-born-digital-objects/)
 
 - Electronic Records Inventory, By Sarah Grimm & Tibaut Houzanme
-https://www.statearchivists.org/download_file/view/364/635/ 
+[https://www.statearchivists.org/download_file/view/364/635/](https://www.statearchivists.org/download_file/view/364/635/) 
 
 - Digital Records Pathways: Topics in Digital Preservation: Module 5: From ad hoc to Governed Appraisal Strategies for Gaining Control of Records in Network Drives / InterPARES / ICA, July 2012, Accessed 3/9/16 
-http://interpares.org/ip3/display_file.cfm?doc=ip3_canada_gs12_module_5_july-2012_DRAFT.pdf 
+[http://interpares.org/ip3/display_file.cfm?doc=ip3_canada_gs12_module_5_july-2012_DRAFT.pdf ](http://interpares.org/ip3/display_file.cfm?doc=ip3_canada_gs12_module_5_july-2012_DRAFT.pdf )
 NB: This source has been critical to the appraisal detail section and its wordings borrowed have been maintained mostly intact in the Json profile and drop-down menu.
