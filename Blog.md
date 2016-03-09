@@ -1,7 +1,7 @@
 #Blog Entries
 
 ## Recent Technical Improvements and Benefits
-A lot of improvements have been made to Bagger recently. Chief among them would be the ability to order your bag-info fields in the custom profiles to achieve consistency in metadata fields display. Others of note would be the addition of new profiles, the switch to use gradle as our build system, general code cleanup and closing of long standing bugs/issues, plus an upgrade to using at least Java version 1.7.
+A lot of improvements have been made to Bagger recently. Chief among them would be the ability to order your metadata sequence (bag-info fields) in the custom profiles to achieve consistency in display and data entry. Others of note would be the addition of new profiles, the switch to use gradle as our build system, general code cleanup and the closing of long standing bugs/issues, last but not least, an upgrade to using at least Java version 1.7.
 
 ## Generic Accession Metadata Profile 
 A generic profile has been included in this version to facilitate accessions. Overall, it draws from five main categories of information to collect: records context, identity and integrity plus their physical and logical characteristics(1).
