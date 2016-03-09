@@ -18,7 +18,7 @@ We always welcome any feedback. Below are some recommended ways to provide feedb
 ## Resources and Credits
 * John Scancella - technical lead with the Library of Congress
 * Tibaut Houzanme - Digital Electronic Records Specialist with the Indiana Archives and Records Administration
-* The following colleagues helped improve the generic profile: Carol Kussmann (University of Minnesota Libaries), Sarah  Barsness (Minnesota Historical Society), Nick Connizzo (Vermont State Archives), Luciana Duranti & InterPARES Education Modules and Metadata Team (Corinne Rogers, Joe Tennis from UW and Kat Timms from LAC)
+* The following colleagues helped improve the generic profile: Luciana Duranti & InterPARES Education Modules and Metadata Team (Corinne Rogers, Joe Tennis from UW and Kat Timms from LAC), Carol Kussmann (Digital Preservation Analyst, University of Minnesota Libraries), Sarah  Barsness (Digital Collections Assistant, Minnesota Historical Society), Nick Connizzo (Digital Archivist, Vermont State Archives), Trevor Owens?
 
 * These resources have influenced the profile creation:
 - All Digital Objects are Born Digital Objects , by Trevor Owens on; accessed 3/1/16
