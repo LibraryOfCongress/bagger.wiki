@@ -7,6 +7,8 @@ A lot of improvements have been made to Bagger recently. Chief among them would 
 A generic profile has been included in this version to facilitate accessions. Overall, it draws from five main categories of information to collect: records context, identity, integrity plus their physical and logical characteristics.
 The fields in these categories are not separated because of limitation in the code. However, they are as extensive as might be needed, particularly for manual accessions. And while very few fields are mandatory and need to be filled out (e.g. Accession/TransferNumber), the vast majority are simply optional, do not need data entry, or can be eliminated from screen view if not needed. This makes the generic profile applicable to most institutional circumstances.
 
+Drop-down menu were created to consistently help select and describe media (CD, DVD, etc.), Hash value types (MD5, SHA-1, etc.), classification (Records series), appraisal (content value to various agents), preservation stage (OAIS SIP, DIP, AIP, etc.) and more. 
+
 
 
 
