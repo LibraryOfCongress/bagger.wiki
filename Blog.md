@@ -40,6 +40,8 @@ We always welcome any feedback. Below are some recommended ways to provide feedb
 * The following colleagues helped improve the generic profile: Luciana Duranti & InterPARES Education Modules and Metadata Team (Corinne Rogers, Joe Tennis from UW and Kat Timms from LAC), Carol Kussmann (Digital Preservation Analyst, University of Minnesota Libraries), Sarah  Barsness (Digital Collections Assistant, Minnesota Historical Society), Nick Connizzo (Digital Archivist, Vermont State Archives), Trevor Owens?
 
 * These resources have influenced the profile creation:
+- InterPARES 3 Project: General Study 15 – Application Profile for Authenticity Metadata (February 2012), by C. Rogers & J. Tennis. Source: [http://www.interpares.org/display_file.cfm?doc= ip3_canada_gs15_final_report_v2.doc](http://www.interpares.org/display_file.cfm?doc= ip3_canada_gs15_final_report_v2.doc)
+ 
 - All Digital Objects are Born Digital Objects , by Trevor Owens on; accessed 3/1/16
 [http://blogs.loc.gov/digitalpreservation/2012/05/all-digital-objects-are-born-digital-objects/](http://blogs.loc.gov/digitalpreservation/2012/05/all-digital-objects-are-born-digital-objects/)
 
