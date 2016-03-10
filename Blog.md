@@ -1,18 +1,18 @@
 #Blog Entries
 
 ## Recent Technical Improvements and Benefits
-A lot of improvements have been made to Bagger recently. Chief among them would be the ability to order your metadata sequence (bag-info fields) in the custom profiles to achieve consistency in display and data entry. Others of note would be the addition of new profiles, the switch to use gradle as our build system, general code cleanup and the closing of long standing bugs/issues, last but not least, an upgrade to using at least Java version 1.7.
+Many improvements have been made to Bagger recently. Chief among them would be the ability to order your metadata sequence (bag-info fields) in the custom profiles to achieve consistency in display and data entry. Others of note would be the addition of new profiles, the switch to use gradle as our build system, general code cleanup and the closing of long standing bugs/issues; last but not least, an upgrade to using at Java version 1.7 and later.
 
 ## Generic Accession Metadata Profile 
 A generic profile has been included in this version to facilitate accessions. Overall, it draws from five main categories of information to collect: records context, identity and integrity plus their physical and logical characteristics(1).
 The fields in these categories are not separated because of limitation in the code. However, they are as extensive as might be needed, particularly for manual accessions. And while very few fields are mandatory and need to be filled out (e.g. Accession/TransferNumber), the vast majority are simply optional, do not need data entry, or can be eliminated from screen view if not needed. This makes the generic profile applicable to most institutional circumstances.
 
-Drop-down menu were created to consistently help select and describe media (CD, DVD, etc.), Hash value types (MD5, SHA-1, etc.), classification (Records series), appraisal (content value to various agents), preservation stage (OAIS SIP, DIP, AIP, etc.) and more. 
+Drop-down menu were created to consistently help select and describe media (CD, DVD, etc.), hash value types (MD5, SHA-1, etc.), classification (Records series), appraisal (content value to various agents), preservation stage (OAIS SIP, DIP, AIP, etc.) and more. 
 
-The justifications behind the metadata profile fields are three folds: 
-1. Ease of use and Understandable and consistent metadata fields
-2. Adaptable to various institutional contexts and practices with optional fields, 
-3. Facilitation of metadata entry at the front end during ingest, and time saving on the backend when uploading these bags into records or preservation systems that comply with the BagIt specification (fields mapping will avoid the laborious re-keying of these metadata collected in the new system). 
+The justifications behind the generic metadata profile fields are three folds: 
+1. Easy to use, understandable and consistent metadata fields: Consistency and pre-identified values in drop-down menu lists will help reduce data entry and variance errors. It will also help find these values more easily once records are accessioned.
+2. Adaptable to various institutional contexts and practices with optional fields: Only seven metadata fields are mandatory for proper accession bag validation. The remaining are optional and do not have to be populated, and also can be eliminated from a session screen. This will meet most collecting institutions's goals. In addition, generic metadata fields from the main menu can be added.
+3. Forward-looking metadata collection: the facilitation of metadata entry at the front end during ingest, and time saving on the back end when uploading these bags into Records or Preservation Systems that comply with the BagIt specification (fields mapping will avoid the laborious re-keying of these metadata collected in the new system). 
 
 Following are two screenshots of Bagger with the generic accession profile selected:
 Screenshot 1 of 2
