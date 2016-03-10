@@ -33,6 +33,7 @@ We always welcome any feedback. Below are some recommended ways to provide feedb
 * For any issues, please open a [github ticket](https://github.com/LibraryOfCongress/bagger/issues/new). 
 * To contact a developer at the Library of Congress please email repo-dev@listserv.loc.gov
 * If you would like to contribute to the code, please submit a [pull request](https://help.github.com/articles/creating-a-pull-request/)
+* If you would like to contribute to the profile by suggesting changes, please access [Generic-Bagger-eRecords-Accession-profile.json](bagger-business/src/main/resources/gov/loc/repository/bagger/profiles/IARA-Indiana-Accession-profile.json)
 
 ## Resources and Credits
 * John Scancella - technical lead with the Library of Congress
