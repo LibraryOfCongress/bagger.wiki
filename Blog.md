@@ -10,9 +10,9 @@ The fields in these categories are not separated because of limitation in the co
 Drop-down menu were created to consistently help select and describe media (CD, DVD, etc.), hash value types (MD5, SHA-1, etc.), classification (Records series), appraisal (content value to various agents), preservation stage (OAIS SIP, DIP, AIP, etc.) and more. 
 
 The justifications behind the generic metadata profile fields are three folds: 
-1. Easy to use, understandable and consistent metadata fields: Consistency and pre-identified values in drop-down menu lists will help reduce data entry and variance errors. It will also help find these values more easily once records are accessioned.
-2. Adaptable to various institutional contexts and practices with optional fields: Only seven metadata fields are mandatory for proper accession bag validation. The remaining are optional and do not have to be populated, and also can be eliminated from a session screen. This will meet most collecting institutions's goals. In addition, generic metadata fields from the main menu can be added.
-3. Forward-looking metadata collection: the facilitation of metadata entry at the front end during ingest, and time saving on the back end when uploading these bags into Records or Preservation Systems that comply with the BagIt specification (fields mapping will avoid the laborious re-keying of these metadata collected in the new system). 
+1. **Easy to use, understandable and consistent metadata fields**: Consistency and pre-identified values in drop-down menu lists will help reduce data entry and variance errors. It will also help find these values more easily once records are accessioned.
+2. **Adaptable to various institutional contexts and practices with optional fields**: Only seven metadata fields are mandatory for proper accession bag validation. The remaining are optional and do not have to be populated, and also can be eliminated from a session screen. This will meet most collecting institutions's goals. In addition, generic metadata fields from the main menu can be added.
+3. **Forward-looking metadata collection**: the facilitation of metadata entry at the front end during ingest, and time saving on the back end when uploading these bags into Records or Preservation Systems that comply with the BagIt specification (fields mapping will avoid the laborious re-keying of these metadata collected in the new system). 
 
 Following are two screenshots of Bagger with the generic accession profile selected:
 Screenshot 1 of 2
