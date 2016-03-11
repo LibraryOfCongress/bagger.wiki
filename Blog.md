@@ -15,7 +15,7 @@ The fields in these categories are not separated because of limitation in the co
 Drop-down menu were created to consistently help select and describe media (CD, DVD, etc.), hash value types (MD5, SHA-1, etc.), classification (Records series), appraisal (content value to various agents), preservation stage (OAIS SIP, DIP, AIP, etc.) and more. 
 
 The justifications behind the generic metadata profile fields are three folds: 
-1. **Easy to use, understandable and consistent metadata fields**: Consistency and pre-identified values in drop-down menu lists will help reduce data entry and variance errors. It will also help find these values more easily once records are accessioned.
+1. **Easy to use, understandable and consistent metadata fields**: Consistency and pre-identified values in drop-down menus will help reduce data entry and variance errors. It will also help find these values more easily once records are accessioned.
 2. **Adaptable to various institutional contexts and practices with optional fields**: Only seven metadata fields are mandatory for proper accession bag validation. The remaining are optional and do not have to be populated, and also can be eliminated from a session screen. This will meet most collecting institutions's goals. In addition, generic metadata fields from the main menu can be added.
 3. **Forward-looking metadata collection**: the facilitation of metadata entry at the front end during ingest, and time saving on the back end when uploading these bags into Records or Preservation Systems that comply with the BagIt specification (fields mapping will avoid the laborious re-keying of these metadata collected in the new system). 
 
@@ -46,14 +46,12 @@ We always welcome any feedback. Below are some recommended ways to provide feedb
 * The following colleagues helped improve the generic profile: Luciana Duranti & InterPARES Education Modules and Metadata Team (Corinne Rogers, Joe Tennis from UW and Kat Timms from LAC), Carol Kussmann (Digital Preservation Analyst, University of Minnesota Libraries), Sarah  Barsness (Digital Collections Assistant, Minnesota Historical Society), Nick Connizzo (Digital Archivist, Vermont State Archives), Trevor Owens?
 
 * These resources have influenced the profile creation:
-- Packaging Content with Bagger: [BaggerForCAD instructions_v4](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwj0guXj4rjLAhWHzoMKHVFyCU4QFggdMAA&url=http%3A%2F%2Fcopyright.gov%2Fcad%2FBaggerForCAD_instructions_v4.ppt&usg=AFQjCNF-UOika3quGV9mPL5r7d5RKnNarA&sig2=1cataVHUBOm1Old2GHByGA), accessed 2/25/16  
-- InterPARES 3 Project: General Study 15 – Application Profile for Authenticity Metadata (February 2012), by C. Rogers & J. Tennis. Source: [http://www.interpares.org/display_file.cfm?doc= ip3_canada_gs15_final_report_v2.doc](http://www.interpares.org/display_file.cfm?doc= ip3_canada_gs15_final_report_v2.doc)
+- United States Copyright Office. Packaging Content with Bagger: [BaggerForCAD instructions_v4](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwj0guXj4rjLAhWHzoMKHVFyCU4QFggdMAA&url=http%3A%2F%2Fcopyright.gov%2Fcad%2FBaggerForCAD_instructions_v4.ppt&usg=AFQjCNF-UOika3quGV9mPL5r7d5RKnNarA&sig2=1cataVHUBOm1Old2GHByGA), accessed 2/25/16  
+- Rogers, C. & Tennis, J. InterPARES 3 Project: General Study 15 – Application Profile for Authenticity Metadata (February 2012), by  Source: [http://www.interpares.org/display_file.cfm?doc= ip3_canada_gs15_final_report_v2.doc](http://www.interpares.org/display_file.cfm?doc= ip3_canada_gs15_final_report_v2.doc). Accessed 3/9/16
  
-- All Digital Objects are Born Digital Objects , by Trevor Owens on; accessed 3/1/16
-[http://blogs.loc.gov/digitalpreservation/2012/05/all-digital-objects-are-born-digital-objects/](http://blogs.loc.gov/digitalpreservation/2012/05/all-digital-objects-are-born-digital-objects/)
+- Owens, T. All Digital Objects are Born Digital Objects [http://blogs.loc.gov/digitalpreservation/2012/05/all-digital-objects-are-born-digital-objects/](http://blogs.loc.gov/digitalpreservation/2012/05/all-digital-objects-are-born-digital-objects/). Accessed 3/1/16
 
-- Electronic Records Inventory, By Sarah Grimm & Tibaut Houzanme
-[https://www.statearchivists.org/download_file/view/364/635/](https://www.statearchivists.org/download_file/view/364/635/) 
+- Grimm, S. & Houzanme, T. [Electronic Records Inventory: A CoSA Educational Webinar. June 10, 2014](https://www.statearchivists.org/download_file/view/364/635/). Accessed 2/28/16
 
 - Digital Records Pathways: Topics in Digital Preservation: Module 5: From ad hoc to Governed Appraisal Strategies for Gaining Control of Records in Network Drives / InterPARES / ICA, July 2012, Accessed 3/9/16 
 [http://interpares.org/ip3/display_file.cfm?doc=ip3_canada_gs12_module_5_july-2012_DRAFT.pdf ](http://interpares.org/ip3/display_file.cfm?doc=ip3_canada_gs12_module_5_july-2012_DRAFT.pdf )
