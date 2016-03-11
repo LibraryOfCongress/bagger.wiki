@@ -1,5 +1,10 @@
 #Blog Entries
 
+## What is Bagger?
+Before detailing the noteworthy improvements to Bagger, let's review what it is. The Bagger application, created for the U.S. Library of Congress as a digital records packaging and ingesting tool, is based on the [BagIt Specification](http://tools.ietf.org/html/draft-kunze-bagit-05). BagIt is “a hierarchical file packaging format for the exchange of generalized digital content. A "bag" has just enough structure to safely enclose descriptive "tags" and a "payload" but does not require any knowledge of the payload's internal semantics.” An application that meets the BagIt specification  allows users or senders and recipients of BagIt packages to verify that the digital contents in the created or received packages retains their integrity upon transfer or validation. During the bagging process, the the digital files are stored a specific folder, the metadata in another, and both the digital files and the metadata are hashed to help verify their integrity. And while there are many applications based on the BagIt spec (such as Command Line Interface and cloud options), the LOC's Bagger is a Graphic User Interface (GUI) based implementation that is usable in a wide variety of computing environment such as Windows and Unix. It aspires to make transfer or ingest of digital records, a fairly easy process for the average computer literate.
+
+
+
 ## Recent Technical Improvements and Benefits
 Many improvements have been made to Bagger recently. Chief among them would be the ability to order your metadata sequence (bag-info fields) in the custom profiles to achieve consistency in display and data entry. Others of note would be the addition of new profiles, the switch to use gradle as our build system, general code cleanup and the closing of long standing bugs/issues; last but not least, an upgrade to using at Java version 1.7 and later.
 
