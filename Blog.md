@@ -10,7 +10,7 @@ Many improvements have been made to Bagger recently. Chief among them would be t
 A generic profile (Digital-Records-Accession-Generic-profile.json) has been included in this version of Bagger to readily facilitate accessions or bagging of digital records for preservation. Overall, this profile draws from two main main categories of information to collect (intellectual and digital components), spread out in five key topics: records context, identity and integrity plus their physical and logical characteristics [Resource 1](#Resource-1).
 The fields in these categories are not separated because of limitation in the code. However, they are as extensive as might be needed, particularly for manual accessions. And while very few fields are mandatory and need to be filled out (e.g. Accession/TransferNumber), the vast majority are simply optional, may be left empty, or can be eliminated from screen view if not needed. This makes the generic profile applicable to most institutional circumstances.
 
-Drop-down menus were created to consistently help select and describe media (e.g. CD, DVD), hash value types (e.g. MD5, SHA-1), classification (e.g. records series, access), appraisal (e.g. value to various agents)[Resource 6](#Resource-6), preservation stage (e.g. OAIS' SIP, DIP AIP cycles) and more. 
+Drop-down menus were created to consistently help select and describe media (e.g. CD, DVD), hash value types (e.g. MD5, SHA-1), classification (e.g. records series, access), appraisal (e.g. value to various agents)[Resource 6](#Resource-6), preservation stage (e.g. SIP, DIP, AIP cycles) and more. 
 
 The justifications behind the generic metadata profile fields are three folds: 
 
@@ -25,7 +25,7 @@ Reasons for collecting metadata values for preservation decision include:
 * allocate sensitive records to special storage location
 * prioritize or enhance the availability (backup, security and recovery) of records tagged with "original", or "Vital".
 
-The generic profile can be used as is, or further customized to fit institutional needs such as digital audio, digital video accession or bagging. The metadata fields are extensible and can be made to include METS, PBCore, EAD, or a variety of metadata standards and fields that would work for each project or institution.
+The generic profile can be used as is, or further customized to fit institutional needs such as digital audio, digital video accession or bagging. The metadata fields are extensible and can be made to include METS, PBCore, EAD, or a variety of metadata standards and fields that would work for any given project or institution.
 
 Following are two screenshots of Bagger with the generic accession profile selected:
 Screenshot 1 of 2
