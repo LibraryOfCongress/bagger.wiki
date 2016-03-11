@@ -48,9 +48,10 @@ We always welcome any feedback. Below are some recommended ways to provide feedb
 * The following colleagues helped improve the generic profile: Luciana Duranti & InterPARES Education Modules and Metadata Team (Corinne Rogers, Joe Tennis from UW and Kat Timms from LAC), Carol Kussmann (Digital Preservation Analyst, University of Minnesota Libraries), Sarah  Barsness (Digital Collections Assistant, Minnesota Historical Society), Nick Connizzo (Digital Archivist, Vermont State Archives), Trevor Owens?
 
 * These resources have influenced the profile creation:
+
+-(1) Rogers, C. & Tennis, J. InterPARES 3 Project: General Study 15 – Application Profile for Authenticity Metadata (February 2012), by  Source: [http://www.interpares.org/display_file.cfm?doc= ip3_canada_gs15_final_report_v2.doc](http://www.interpares.org/display_file.cfm?doc= ip3_canada_gs15_final_report_v2.doc). Accessed 3/9/16
 - IETF. [BagIt Specification Version 0.97, Draft 13, of January, 2016](http://tools.ietf.org/html/draft-kunze-bagit-13). Accessed 3/11/16 
 - United States Copyright Office. Packaging Content with Bagger: [BaggerForCAD instructions_v4](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwj0guXj4rjLAhWHzoMKHVFyCU4QFggdMAA&url=http%3A%2F%2Fcopyright.gov%2Fcad%2FBaggerForCAD_instructions_v4.ppt&usg=AFQjCNF-UOika3quGV9mPL5r7d5RKnNarA&sig2=1cataVHUBOm1Old2GHByGA), accessed 2/25/16  
-- Rogers, C. & Tennis, J. InterPARES 3 Project: General Study 15 – Application Profile for Authenticity Metadata (February 2012), by  Source: [http://www.interpares.org/display_file.cfm?doc= ip3_canada_gs15_final_report_v2.doc](http://www.interpares.org/display_file.cfm?doc= ip3_canada_gs15_final_report_v2.doc). Accessed 3/9/16
  
 - Owens, T. All Digital Objects are Born Digital Objects [http://blogs.loc.gov/digitalpreservation/2012/05/all-digital-objects-are-born-digital-objects/](http://blogs.loc.gov/digitalpreservation/2012/05/all-digital-objects-are-born-digital-objects/). Accessed 3/1/16
 
