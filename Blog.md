@@ -21,11 +21,12 @@ The justifications behind the generic metadata profile fields are three folds:
 3. **Forward-looking metadata collection for later preservation decisions**: the facilitation of metadata entry at the front end during ingest, and time saving on the back end when uploading these bags into Records or Preservation Systems that comply with the BagIt specification (fields mapping will avoid the laborious re-keying of these metadata collected in the new system). In addition, records can be searched for in the repository where bags are stored, or in the system that takes over the bags management. Searches for, or mappings to the metadata values can be made for a finite number of reasons.
 
 Reasons for collecting metadata values for preservation decision include: 
+* identify records that are available only in digital formats 
 * find records in proprietary formats that need migration, 
 * allocate sensitive records to special storage location
-* prioritize or enhance the availability (backup, security and recovery) of records tagged with "original", or "Vital".
+* prioritize or enhance the availability (backup, security and recovery) of records with "Original", or "Vital" tags.
 
-The generic profile can be used as is, or further customized to fit institutional needs such as digital audio, digital video accession or bagging. The metadata fields are extensible and can be made to include METS, PBCore, EAD, or a variety of metadata standards and fields that would work for any given project or institution.
+The generic profile can be used as is, or can be further customized to fit institutional needs such as digital audio, digital video accession or bagging. The metadata fields are extensible and can be made to include METS, PBCore, EAD, or a variety of metadata standards and fields that would work for any given project or institution.
 
 Following are two screenshots of Bagger with the generic accession profile selected:
 Screenshot 1 of 2
