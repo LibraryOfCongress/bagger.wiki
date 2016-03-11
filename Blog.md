@@ -1,14 +1,13 @@
 #Blog Entries
 
 ## What is Bagger?
-Bagger is a digital records packaging and validation tool based on the BagIt Specification. A BagIt-compliant tool allows users or senders and recipients of BagIt packages to verify that the digital contents in the created or received packages are what they are claimed to be --bitwise-- upon transfer or validation. During the bagging process, the digital files are stored in a specific folder and both the digital files and the metadata are hashed to help validate their integrity. The LOC's Bagger is a Graphic User Interface (GUI) based implementation of BagIt. It works in a wide variety of computing environment such as Windows, Linux and Mac because it is built on Java. Bagger's use for transfer or ingest of digital records is a much more usable tool by the average computer literate than a command-line implementation. For further notes on BagIt and Bagger, skip ahead [to the bottom of this blog](#Further-notes-on-BagIt). 
-
+Bagger is a digital records packaging and validation tool based on the BagIt Specification [Resource 2](#Resource-2). A BagIt-compliant tool allows users or senders and recipients of BagIt packages to verify that the digital contents in the created or received packages are what they are claimed to be --bitwise-- upon transfer or validation. During the bagging process, the digital files are stored in a specific folder and both the digital files and the metadata are hashed to help validate their integrity. The LOC's Bagger is a Graphic User Interface (GUI) based implementation of BagIt. It works in a wide variety of computing environment such as Windows, Linux and Mac because it is built on Java. Bagger's use for transfer or ingest of digital records is a much more usable tool by the average computer literate than a command-line implementation. For further notes on BagIt and Bagger, skip ahead [to the bottom of this blog](#Further-notes-on-BagIt). 
 
 ## Recent Technical Improvements and Benefits
 Many improvements have been made to Bagger recently. Chief among them would be the ability to order your metadata sequence (bag-info fields) in the custom profiles to achieve consistency in display and data entry. Others of note would be the addition of new profiles, the switch to use gradle as our build system, general code cleanup and the closing of long standing bugs/issues; last but not least, an upgrade to using at Java version 1.7 and later.
 
 ## A New Bag Creation or Digital Accession Profile 
-A generic profile (Generic-eRecords-Accession-profile.json) has been included in this version of Bagger to readily facilitate accessions or bagging of digital records for preservation. Overall, this profile draws from five main categories of information to collect: records context, identity and integrity plus their physical and logical characteristics [1](#reference-1).
+A generic profile (Generic-eRecords-Accession-profile.json) has been included in this version of Bagger to readily facilitate accessions or bagging of digital records for preservation. Overall, this profile draws from five main categories of information to collect: records context, identity and integrity plus their physical and logical characteristics [Resource 1](#Resource-1).
 The fields in these categories are not separated because of limitation in the code. However, they are as extensive as might be needed, particularly for manual accessions. And while very few fields are mandatory and need to be filled out (e.g. Accession/TransferNumber), the vast majority are simply optional, do not need data entry, or can be eliminated from screen view if not needed. This makes the generic profile applicable to most institutional circumstances.
 
 Drop-down menu were created to consistently help select and describe media (CD, DVD, etc.), hash value types (MD5, SHA-1, etc.), classification (Records series), appraisal (content value to various agents), preservation stage (OAIS SIP, DIP, AIP, etc.) and more. 
@@ -49,29 +48,29 @@ We always welcome any feedback. Below are some recommended ways to provide feedb
 * If you would like to contribute to the code, please submit a [pull request](https://help.github.com/articles/creating-a-pull-request/)
 * If you would like to contribute to the profile by suggesting changes, please access [Generic-Bagger-eRecords-Accession-profile.json](bagger-business/src/main/resources/gov/loc/repository/bagger/profiles/IARA-Indiana-Accession-profile.json)
 
-## Resources and Credits
+## Credits
 * John Scancella - technical lead with the Library of Congress
 * Tibaut Houzanme - Digital Electronic Records Specialist with the Indiana Archives and Records Administration
 * The following colleagues helped improve the generic profile: Luciana Duranti & InterPARES Education Modules and Metadata Team (Corinne Rogers, Joe Tennis from UW and Kat Timms from LAC), Carol Kussmann (Digital Preservation Analyst, University of Minnesota Libraries), Sarah  Barsness (Digital Collections Assistant, Minnesota Historical Society), Nick Connizzo (Digital Archivist, Vermont State Archives), Trevor Owens?
 
 * These resources have influenced the profile creation:
 
-##### reference 1
+##### Resource 1
 Rogers, C. & Tennis, J. InterPARES 3 Project: General Study 15 – Application Profile for Authenticity Metadata (February 2012), by  Source: [http://www.interpares.org/display_file.cfm?doc= ip3_canada_gs15_final_report_v2.doc](http://www.interpares.org/display_file.cfm?doc= ip3_canada_gs15_final_report_v2.doc). Accessed 3/9/16
 
-##### reference 2
+##### Resource 2
 IETF. [BagIt Specification Version 0.97, Draft 13, of January, 2016](http://tools.ietf.org/html/draft-kunze-bagit-13). Accessed 3/11/16 
 
-##### reference 3
+##### Resource 3
 United States Copyright Office. Packaging Content with Bagger: [BaggerForCAD instructions_v4](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwj0guXj4rjLAhWHzoMKHVFyCU4QFggdMAA&url=http%3A%2F%2Fcopyright.gov%2Fcad%2FBaggerForCAD_instructions_v4.ppt&usg=AFQjCNF-UOika3quGV9mPL5r7d5RKnNarA&sig2=1cataVHUBOm1Old2GHByGA), accessed 2/25/16  
 
-##### reference 4 
+##### Resource 4 
 Owens, T. All Digital Objects are Born Digital Objects [http://blogs.loc.gov/digitalpreservation/2012/05/all-digital-objects-are-born-digital-objects/](http://blogs.loc.gov/digitalpreservation/2012/05/all-digital-objects-are-born-digital-objects/). Accessed 3/1/16
 
-##### reference 5
+##### Resource 5
 Grimm, S. & Houzanme, T. [Electronic Records Inventory: A CoSA Educational Webinar. June 10, 2014](https://www.statearchivists.org/download_file/view/364/635/). Accessed 2/28/16
 
-##### reference 6
+##### Resource 6
 Digital Records Pathways: Topics in Digital Preservation: Module 5: From ad hoc to Governed Appraisal Strategies for Gaining Control of Records in Network Drives / InterPARES / ICA, July 2012, Accessed 3/9/16 
 [http://interpares.org/ip3/display_file.cfm?doc=ip3_canada_gs12_module_5_july-2012_DRAFT.pdf ](http://interpares.org/ip3/display_file.cfm?doc=ip3_canada_gs12_module_5_july-2012_DRAFT.pdf )
 NB: This source has been critical to the appraisal detail section and its wordings borrowed have been maintained mostly intact in the Json profile and drop-down menu.
