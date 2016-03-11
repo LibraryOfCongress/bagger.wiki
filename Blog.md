@@ -24,7 +24,7 @@ The justifications behind the generic metadata profile fields are three folds:
 Reasons for collecting metadata values for preservation decision include: 
 * find records in proprietary formats that need migration, 
 * allocate sensitive records to special storage location
-* prioritize or enhance backup/availability, security and recovery of records tagged with "original", or "Vital".
+* prioritize or enhance the availability (backup, security and recovery) of records tagged with "original", or "Vital".
 
 The generic profile can be used as is, or further customized to fit institutional needs such as digital audio, digital video accession or bagging. The metadata fields are extensible and can be made to include METS, PBCore, EAD, or a variety of metadata standards and fields that would work for each project or institution.
 
