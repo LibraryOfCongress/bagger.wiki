@@ -5,10 +5,10 @@ Bagger is a digital records packaging and validation tool based on the BagIt Spe
 
 ## Recent Technical Improvements and Benefits
 Many improvements have been made to Bagger recently. Chief among them would be the ability to order your metadata sequence (bag-info fields) in the custom profiles, to achieve consistency in display and data entry. Others of note would be the addition of new profiles, the switch to use gradle as our build system and last but not least, an upgrade to using Java version 1.7 and later.
-* Adding more profiles to Bagger's versions going forward would give the user community more options for readily available profiles and the ability to compare fields.
-* Using Gradle as the build system provide the advantage....
-* Making Bagger work with Java 1.7 and later provides the advantage of ....
-In addition to these changes, Bagger went through a general code cleanup and long standing bugs/issues were closed. This leaves us to address the new generic profile created and why that matters.
+* Adding more profiles to Bagger's versions going forward would give the user and archival communities more options. Also, users can compare various existing profiles and fields to decide on their own requirements.
+* Using Gradle as the build system provide the advantage of....
+* Making Bagger work with Java 1.7 and later helps with ....security?
+In addition to these changes, Bagger went through a general code cleanup and long standing bugs/issues were closed. This leaves us to address the new generic accession profile created and its benefits.
 
 ## A New Bag Creation or Digital Accession Profile 
 A generic profile (Digital-Records-Accession-Generic-profile.json) has been included in the newest version of Bagger, to readily facilitate accessions or bagging of digital records for preservation. Overall, this profile draws from two main main categories of information to collect (intellectual and digital components), spread out in five key topics: records context, identity and integrity plus their physical and logical characteristics [Resource 1](#Resource-1).
