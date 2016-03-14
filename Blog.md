@@ -10,21 +10,21 @@ Many improvements have been made to Bagger recently. Chief among them would be t
 A generic profile (Digital-Records-Accession-Generic-profile.json) has been included in this version of Bagger to readily facilitate accessions or bagging of digital records for preservation. Overall, this profile draws from two main main categories of information to collect (intellectual and digital components), spread out in five key topics: records context, identity and integrity plus their physical and logical characteristics [Resource 1](#Resource-1).
 The fields in these categories are not separated because of limitation in the code. However, they are as extensive as might be needed, particularly for manual accessions. And while very few fields are mandatory and need to be filled out (e.g. Accession/TransferNumber), the vast majority are simply optional, may be left empty, or can be eliminated from screen view if not needed. This makes the generic profile applicable to most institutional circumstances.
 
-Drop-down menus were created to consistently help select and describe media (e.g. CD, DVD), hash value types (e.g. MD5, SHA-1), classification (e.g. records series, access), appraisal (e.g. value to various agents)[Resource 6](#Resource-6), preservation stage (e.g. SIP, DIP, AIP cycles) and more. 
+Drop-down menus were created to help select and describe with consistency, media (e.g. CD, DVD), hash value types (e.g. MD5, SHA-1), classification (e.g. records series, access), appraisal (e.g. value to various agents)[Resource 6](#Resource-6), preservation stage (e.g. SIP, DIP, AIP cycles) and more. 
 
-The justifications behind the generic metadata profile fields are three folds: 
+The justifications behind the generic metadata profile fields are four folds: 
 
 1. **Easy to use, understandable and consistent metadata fields**: Consistency and pre-identified values in drop-down menus will help reduce data entry and variance errors. It will also help find these values more easily once records are accessioned.
 
-2. **Adaptable to various institutional contexts and practices with optional fields**: Only six metadata fields are mandatory for proper accession completion. The remaining metadata fields are optional to fill out. They may be eliminated from a session screen if not needed. This minimum level of required metadata would meet most collecting institutions's goals, though each institution can create its own profile to add or enforce its required metadata. In addition, generic metadata fields from the main menu can be added, that draw from the BagIt spec.
+2. **Adaptable to various institutional contexts and practices with optional fields**: Only six metadata fields are mandatory for proper accession completion. The remaining metadata fields are optional to fill out. They may be eliminated from a session screen if not needed. This minimum level of required metadata would meet most collecting institutions' goals, though each institution can create its own profile to add or enforce its required metadata. In addition, generic metadata fields from the main menu can be added, that draw from the BagIt spec.
 
-3. **Forward-looking metadata collection for later preservation decisions**: the facilitation of metadata entry at the front end during ingest, and time saving on the back end when uploading these bags into Records or Preservation Systems that comply with the BagIt specification (fields mapping will avoid the laborious re-keying of these metadata collected in the new system). In addition, records can be searched for in the repository where bags are stored, or in the system that takes over the bags management. Searches for, or mappings to the metadata values can be made for a finite number of reasons.
+3. ** Enable collection of data points that matter for preservation decisions: For example, the reasons for collecting metadata values for preservation decision include: 
+**** identify records that are available only in digital formats 
+**** find records in proprietary formats that need migration, 
+**** allocate sensitive records to special storage location
+**** prioritize or enhance the availability (backup, security and recovery) of records with "Original", or "Vital" tags.
 
-Reasons for collecting metadata values for preservation decision include: 
-* identify records that are available only in digital formats 
-* find records in proprietary formats that need migration, 
-* allocate sensitive records to special storage location
-* prioritize or enhance the availability (backup, security and recovery) of records with "Original", or "Vital" tags.
+4. **Forward-looking metadata collection for later preservation decisions**: the facilitation of metadata entry at the front end during ingest, and time saving on the back end when uploading these bags into Records or Preservation Systems that comply with the BagIt specification (fields mapping will avoid the time-consuming re-keying of these metadata collected into the new system). In addition, records can be searched for in the repository where bags are stored, or in the system that takes over the bags management. Searches for, or mappings to the metadata values can be made for a finite number of reasons.
 
 The generic profile can be used as is, or can be further customized to fit institutional needs such as digital audio, digital video accession or bagging. The metadata fields are extensible and can be made to include METS, PBCore, EAD, or a variety of metadata standards and fields that would work for any given project or institution.
 
