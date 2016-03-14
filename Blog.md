@@ -14,19 +14,15 @@ Drop-down menus were created to help select and describe with consistency, media
 
 The justifications behind the generic metadata profile fields are four folds: 
 
-1. **Easy to use, understandable and consistent metadata fields**: Consistency and pre-identified values in drop-down menus will help reduce data entry and variance errors. It will also help find these values more easily once records are accessioned.
+1. **Easy to use, understandable and consistent metadata fields**: Consistency and pre-identified values in drop-down menus will help reduce data entry and variance errors. It will also help search and find these values more easily once records are accessioned.
 
 2. **Adaptable to various institutional contexts and practices with optional fields**: Only six metadata fields are mandatory for proper accession completion. The remaining metadata fields are optional to fill out. They may be eliminated from a session screen if not needed. This minimum level of required metadata would meet most collecting institutions' goals, though each institution can create its own profile to add or enforce its required metadata. In addition, generic metadata fields from the main menu can be added, that draw from the BagIt spec.
 
-3. ** Enable collection of data points that matter for preservation decisions: For example, the reasons for collecting metadata values for preservation decision include: 
-**** identify records that are available only in digital formats 
-**** find records in proprietary formats that need migration, 
-**** allocate sensitive records to special storage location
-**** prioritize or enhance the availability (backup, security and recovery) of records with "Original", or "Vital" tags.
+3. **Enable the collection of data points that matter for preservation decisions/actions**. For example, some of the reasons for collecting metadata values for preservation decision include the possibility for decision makers to: identify records that are available only in digital formats and treat them accordingly; locate records in proprietary digital formats that need migration to open standards formats; allocate sensitive records to appropriate storage location; prioritize or enhance the availability (backup, security and recovery) of records with "Vital", or "Sensitive" tags.
 
-4. **Forward-looking metadata collection for later preservation decisions**: the facilitation of metadata entry at the front end during ingest, and time saving on the back end when uploading these bags into Records or Preservation Systems that comply with the BagIt specification (fields mapping will avoid the time-consuming re-keying of these metadata collected into the new system). In addition, records can be searched for in the repository where bags are stored, or in the system that takes over the bags management. Searches for, or mappings to the metadata values can be made for a finite number of reasons.
+4. **Integratable metadata fields with preservation systems that take over the management of the bags**. By using a consistent structure of metadata fields in a profile, bags are created with well structured metadata. Mapping these fields to a preservation system's metadata that takes over the management of the bags is easier. Taking advantage of this possibility will avoid the time-consuming re-keying of these metadata, if already collected, into the new system. Through this integration, the preservation system will be made to effectively know what to do with each part of the bag and each metadata field. 
 
-The generic profile can be used as is, or can be further customized to fit institutional needs such as digital audio, digital video accession or bagging. The metadata fields are extensible and can be made to include METS, PBCore, EAD, or a variety of metadata standards and fields that would work for any given project or institution.
+Bagger's generic accession profile can be used as is, or can be further customized to fit institutional needs such as enforcing certain metadata, additional fields for digital audio/video. The metadata fields are extensible and can be made to include METS, PBCore, EAD, or a variety of metadata fields names that would work for any given project or institution.
 
 Following are two screenshots of Bagger with the generic accession profile selected:
 Screenshot 1 of 2
