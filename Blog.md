@@ -6,8 +6,8 @@ Bagger is a digital records packaging and validation tool based on the BagIt Spe
 ## Recent Technical Improvements and Benefits
 Many improvements have been made to Bagger recently. Chief among them would be the ability to order your metadata sequence (bag-info fields) in the custom profiles, to achieve consistency in display and data entry. Others of note would be the addition of new profiles, the switch to use gradle as our build system and last but not least, an upgrade to using Java version 1.7 and later.
 * Adding more profiles to Bagger's versions going forward would give the user and archival communities more options. Also, users can compare various existing profiles and fields to decide on their own requirements.
-* Using Gradle as the build system provide the advantage of....
-* Making Bagger work with Java 1.7 and later helps with ....security?
+* Using Gradle as the build system provide the advantage of using a domain specific language (DSL) in order to specify build logic. The use of a DSL leads to concise, maintainable and comprehensible builds. Gradle is quickly becoming the standard build system for java, thus we are also future proofing our build system.
+* Making Bagger work with Java 1.7 and not only helps with security, but more importantly brings with it a [whole host of new language features](https://www.oreilly.com/learning/java7-features) that allow for easier maintenance and speed increases.
 In addition to these changes, Bagger went through a general code cleanup and long standing bugs/issues were closed. This leaves us to address the new generic accession profile created and its benefits.
 
 ## A New Bag Creation or Digital Accession Profile 
