@@ -10,7 +10,7 @@ Many improvements have been made to Bagger recently. Chief among them would be t
 * Making Bagger work with Java 1.7 not only helps with security, but more importantly brings, a [whole host of new and agile programming language features](https://www.oreilly.com/learning/java7-features) that allow for easier maintenance and performance improvement.
 In addition to these changes, Bagger went through a general code cleanup and long standing bugs/issues were closed. This leaves us to address the new generic accession profile created and its benefits.
 
-## A New Bag Creation or Digital Accession Profile)
+## A New Bag Creation or Digital Accession Profile
 A generic profile (Digital-Records-Accession-Generic-profile.json) has been included in the newest version of Bagger, to readily facilitate accessions or bagging of digital records for preservation. Overall, this profile draws from two main main categories of information to collect (intellectual and digital components), spread out in five key topics: records context, identity and integrity plus their physical and logical characteristics [Resource 1](#Resource-1).
 The fields in these categories are not separated because of limitation in the code. However, they are as extensive as might be needed, particularly for manual accessions. And while very few fields are mandatory and need to be filled out (e.g. Accession/TransferNumber), the vast majority are simply optional, may be left empty, or can be eliminated from screen view if not needed. This makes the generic profile applicable to most institutional circumstances.
 
