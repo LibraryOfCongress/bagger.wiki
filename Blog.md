@@ -51,7 +51,7 @@ We always welcome any feedback. Below are some recommended ways to provide feedb
 
 ## Credits
 * John Scancella - technical lead with the Library of Congress
-* Tibaut Houzanme - Digital Electronic Records Specialist with the Indiana Archives and Records Administration
+* Tibaut Houzanme - Digital Electronic Records Specialist with the Indiana Archives and Records Administration (Jim Corridan made the decision for the required fields in IARA's profile)
 * The generic profile has benefitted greatly from the overall framework developed by the InterPARES Trust's prior studies on authenticity and metadata profile in applications. Our sincere thanks to Prof. Luciana Duranti, Corinne Rogers and the InterPARES Trust Team for the permission to use part of their content and for their sharing of useful additional resources mentioned below.
 * The following colleagues helped improve the generic profile: Carol Kussmann (Digital Preservation Analyst, University of Minnesota Libraries), Luciana Duranti & InterPARES Education Modules and Metadata Team (Corinne Rogers, Joe Tennis from UW and Kat Timms from LAC), Sarah Barsness (Digital Collections Assistant, Minnesota Historical Society), Nick Connizzo (Digital Archivist, Vermont State Archives), Trevor Owens?
 
