@@ -38,8 +38,8 @@ Screenshot 2 of 2
 --->insert image here
 
 
-## How to download and use Bagger version <LATEST>
-Whenever a new version of Bagger is released you can download it from our github repository [here](https://github.com/LibraryOfCongress/bagger/releases/latest). You can also watch our repository so that you are notified when there are new releases automatically.
+## How to download and use Bagger's latest version <LATEST>
+Whenever a new version of Bagger is released you can download it from our github repository [here](https://github.com/LibraryOfCongress/bagger/releases/latest) or navigate to [https://github.com/LibraryOfCongress/bagger/releases/latest] . You can also watch our repository so that you are notified when there are new releases automatically.
 
 ## Feedback and how to contribute
 We always welcome any feedback. Below are some recommended ways to provide feedback and to contribute:
