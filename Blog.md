@@ -30,14 +30,9 @@ The justifications behind the generic metadata profile fields are four folds:
 Bagger's generic accession profile can be used as is, or can be further customized to fit institutional needs such as enforcing certain metadata, additional fields for digital audio/video (e.g. audio/video length) or other document forms. Bagger's platform makes metadata fields extensible in a profile, and can used to include a variety of fields names that would work for any given project or considering standards such as METS, PBCore, EAD, or a custom field-naming scheme.
 
 Following are two screenshots of Bagger with the generic accession profile selected:
-Screenshot 1 of 2
+![Indiana Archives and Records Administration's Accession Profile in Bagger - screenshot 1 of 2](https://cloud.githubusercontent.com/assets/879085/13825458/0b21ed3e-eb89-11e5-9f57-a5932b934399.PNG)
 
---->insert image here
-
-Screenshot 2 of 2
- 
---->insert image here
-
+![Indiana Archives and Records Administration's Digital Accession Profile in Bagger - screenshot 2 of 2](https://cloud.githubusercontent.com/assets/879085/13825461/0f63e320-eb89-11e5-9c9a-ce2cd3e784fe.PNG)
 
 ## How to download and use Bagger's latest version <LATEST>
 Whenever a new version of Bagger is released you can download it from our github repository [here](https://github.com/LibraryOfCongress/bagger/releases/latest) or navigate to [https://github.com/LibraryOfCongress/bagger/releases/latest] . You can also watch our repository so that you are notified when there are new releases automatically.
