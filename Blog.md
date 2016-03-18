@@ -22,11 +22,11 @@ The Indiana Archives and Records Administration prepared an accession profile th
 4. **Metadata fields may be mapped to preservation systems**. By using a consistent structure of metadata fields in a profile, bags will be created with well structured schema that responds to the need of most institutions. This makes it easier to map the bags' fields and content to those of a preservation system's. Taking advantage of this possibility will reduce the data entry time when importing bags into a preservation system. In doing so, the preservation system will be made to effectively know what to do with each part of the bags and each metadata field and its captured value. Following are two screenshots of Bagger with the full list of metadata fields:
 
 Screenshot 1: First set of metadata fields within IARA's accession profile
-![Indiana Archives and Records Administration's Accession Profile in Bagger - screenshot 1 of 2](https://cloud.githubusercontent.com/assets/879085/13825458/0b21ed3e-eb89-11e5-9f57-a5932b934399.PNG)
+![Indiana Archives and Records Administration's Accession Profile in Bagger - screenshot 1 of 2](https://github.com/houzanme1/bagger/blob/master/Bagger_Digital-Records-Accession-IARA-INDIANA-profile_screen-1of2.PNG)
 
 
 Screenshot 2: Second set of metadata fields within IARA's accession profile
-![Indiana Archives and Records Administration's Digital Accession Profile in Bagger - screenshot 2 of 2](https://cloud.githubusercontent.com/assets/879085/13825461/0f63e320-eb89-11e5-9c9a-ce2cd3e784fe.PNG)
+![Indiana Archives and Records Administration's Digital Accession Profile in Bagger - screenshot 2 of 2](https://github.com/houzanme1/bagger/blob/master/Bagger_Digital-Records-Accession-IARA-INDIANA-profile_screen-2of2.PNG)
 
 In both screenshots, the letter "R" signifies that that metadata field is required and a value must be entered before closing the bag. The drop-down selection marked with "???" signifies that a value can be selected by clicking on the screen. Because one accession can come on multiple storage media/carriers, this field has been repeated five times (arbitrarily) to allow for multiple choices and entries, and can be further expanded. The number of media received, when entered with consistency, can help with easier media count. Before completing the bag, it is optional to choose the type of hash type (Md5, SHA1, etc.), for the digital objects or the metadata files. Once completed, Bagger also adds the size of the bag in Bytes and in Megabytes. Overall, once all the required metadata is entered, the digital objects are added, the bag can be completed to the specification of the repository. A successful bagging session process will see the "Bag Saved Successfully" displayed. 
 
