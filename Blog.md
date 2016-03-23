@@ -44,7 +44,7 @@ We always welcome any feedback. Below are some recommended ways to provide feedb
 * If you would like to contribute to the profile by suggesting changes, please access [Generic-Bagger-eRecords-Accession-profile.json](bagger-business/src/main/resources/gov/loc/repository/bagger/profiles/IARA-Indiana-Accession-profile.json)
 
 ## Credits
-* John Scancella - technical lead with the Library of Congress
+* John Scancella - Technical lead with the Library of Congress
 * Tibaut Houzanme - Digital Electronic Records Specialist with the Indiana Archives and Records Administration 
 * The generic profile has benefited greatly from the overall framework developed by the InterPARES Trust's prior studies on authenticity and metadata profile in applications. Our sincere thanks to Prof. Luciana Duranti, Corinne Rogers, Joseph T. Tennis (UW), Lyse Rowledge, Kat Timms (LAC), Scott Owens, and the InterPARES Trust Team for the permission to use part of their content, additional resources and useful comments they shared. Their contribution is of conceptual nature.
 * The following colleagues helped improve the profiles from practician's perspective: Carol Kussmann (Digital Preservation Analyst at the University of Minnesota Libraries), Sarah Barsness (Digital Collections Assistant, Minnesota Historical Society) and Nick Connizzo (Digital Archivist, Vermont State Archives).
@@ -69,7 +69,7 @@ Grimm, S. & Houzanme, T. [Electronic Records Inventory: A CoSA Educational Webin
 ##### Resource 6
 Digital Records Pathways: Topics in Digital Preservation: Module 5: From ad hoc to Governed Appraisal Strategies for Gaining Control of Records in Network Drives / InterPARES / ICA, July 2012, Accessed 3/9/16 
 [http://interpares.org/ip3/display_file.cfm?doc=ip3_canada_gs12_module_5_july-2012_DRAFT.pdf ](http://interpares.org/ip3/display_file.cfm?doc=ip3_canada_gs12_module_5_july-2012_DRAFT.pdf )
-NB: This source has been critical to the appraisal detail section and its wordings, used with permission, were maintained  mostly intact in the Json profile and drop-down menu.
+NB: Some of the wording in this resource were used with permission in the Json profile and drop-down menu.
 
 ##### Further notes on BagIt
 The Bagger application, created for the U.S. Library of Congress as a digital records packaging and ingesting tool, is based on the [BagIt Specification, Draft 13, version 0.97](http://tools.ietf.org/html/draft-kunze-bagit-13). BagIt is a "hierarchical file packaging format designed to support disk-based or network-based storage and transfer of arbitrary digital content". According to the specification, a bag consists of a payload (digital files) and tags (metadata) "intended to facilitate and document the storage and transfer of the bag.  "The name, BagIt, is inspired by the "enclose and deposit" method (ENCDEP), sometimes referred to as "bag it and tag it"." Further, the specs indicate that "BagIt is widely used for preserving digital assets originating from different domains". BagIt has been adopted for digital preservation by the Library of Congress, the Dryad Data Repository, NSF DataONE, the Rockefeller Archive Center. It is also used at these universities: Cornell, Purdue, Stanford, Ghent, New York and the University of California. BagIt has been implemented for, or written in Python, Ruby, Java, Perl and PHP. 
