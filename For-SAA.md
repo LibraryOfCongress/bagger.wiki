@@ -1,6 +1,6 @@
 Using Bagger for Digital Records Accession
 
-(in 600 words or less!)
+(in 600 words or less)
 
 Skeleton:
 
