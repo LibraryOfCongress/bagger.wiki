@@ -55,7 +55,9 @@ We always welcome any feedback. Below are some recommended ways to provide feedb
 Rogers, C. & Tennis, J. [InterPARES 3 Project: General Study 15 – Application Profile for Authenticity Metadata (February 2012)](http://www.interpares.org/mwg-internal/de5fs23hu73ds/progress?id=r5O6T35zr8ll3DTuRWBtdXaJpfydo86b9qIbZaD44mw,&dl). Accessed 3/9/16 
 
 ##### Resource 2
-IETF. [BagIt Specification Version 0.97, Draft 13, of January, 2016](http://tools.ietf.org/html/draft-kunze-bagit-13). Accessed 3/11/16 
+Digital Records Pathways: Topics in Digital Preservation: Module 5: From ad hoc to Governed Appraisal Strategies for Gaining Control of Records in Network Drives / InterPARES / ICA, July 2012, Accessed 3/9/16 
+[http://interpares.org/ip3/display_file.cfm?doc=ip3_canada_gs12_module_5_july-2012_DRAFT.pdf ](http://interpares.org/ip3/display_file.cfm?doc=ip3_canada_gs12_module_5_july-2012_DRAFT.pdf ). Accessed 3/15/2016
+NB: Some of the wording in this resource were used with permission in the Json profile and drop-down menu.
 
 ##### Resource 3
 United States Copyright Office. Packaging Content with Bagger: [BaggerForCAD instructions_v4](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwj0guXj4rjLAhWHzoMKHVFyCU4QFggdMAA&url=http%3A%2F%2Fcopyright.gov%2Fcad%2FBaggerForCAD_instructions_v4.ppt&usg=AFQjCNF-UOika3quGV9mPL5r7d5RKnNarA&sig2=1cataVHUBOm1Old2GHByGA), accessed 2/25/16  
@@ -67,9 +69,7 @@ Owens, T. All Digital Objects are Born Digital Objects [http://blogs.loc.gov/dig
 Grimm, S. & Houzanme, T. [Electronic Records Inventory: A CoSA Educational Webinar. June 10, 2014](https://www.statearchivists.org/download_file/view/364/635/). Accessed 2/28/16
 
 ##### Resource 6
-Digital Records Pathways: Topics in Digital Preservation: Module 5: From ad hoc to Governed Appraisal Strategies for Gaining Control of Records in Network Drives / InterPARES / ICA, July 2012, Accessed 3/9/16 
-[http://interpares.org/ip3/display_file.cfm?doc=ip3_canada_gs12_module_5_july-2012_DRAFT.pdf ](http://interpares.org/ip3/display_file.cfm?doc=ip3_canada_gs12_module_5_july-2012_DRAFT.pdf ). Accessed 3/15/2016
-NB: Some of the wording in this resource were used with permission in the Json profile and drop-down menu.
+IETF. [BagIt Specification Version 0.97, Draft 13, of January, 2016](http://tools.ietf.org/html/draft-kunze-bagit-13). Accessed 3/11/16 
 
 ##### Further notes on BagIt
 The Bagger application, created for the U.S. Library of Congress as a digital records packaging and ingesting tool, is based on the [BagIt Specification, Draft 13, version 0.97](http://tools.ietf.org/html/draft-kunze-bagit-13). BagIt is a "hierarchical file packaging format designed to support disk-based or network-based storage and transfer of arbitrary digital content". According to the specification, a bag consists of a payload (digital files) and tags (metadata) "intended to facilitate and document the storage and transfer of the bag.  "The name, BagIt, is inspired by the "enclose and deposit" method (ENCDEP), sometimes referred to as "bag it and tag it"." Further, the specs indicate that "BagIt is widely used for preserving digital assets originating from different domains". BagIt has been adopted for digital preservation by the Library of Congress, the Dryad Data Repository, NSF DataONE, the Rockefeller Archive Center. It is also used at these universities: Cornell, Purdue, Stanford, Ghent, New York and the University of California. BagIt has been implemented for, or written in Python, Ruby, Java, Perl and PHP. 
