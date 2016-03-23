@@ -46,7 +46,7 @@ We always welcome any feedback. Below are some recommended ways to provide feedb
 * John Scancella - Technical lead with The Library of Congress
 * Tibaut Houzanme - Digital Electronic Records Specialist with the Indiana Archives and Records Administration 
 * The generic profile has benefited greatly from the overall framework developed by the InterPARES Trust's prior studies on authenticity and metadata profile in applications. Our sincere thanks to Prof. Luciana Duranti, Corinne Rogers, Joseph T. Tennis (UW), Lyse Rowledge, Kat Timms (LAC), Scott Owens, and the InterPARES Trust Team for the permission to use part of their content, additional resources and useful comments they shared. Their contribution is of conceptual nature.
-* The following colleagues helped improve the profiles from practician's perspective: Carol Kussmann (Digital Preservation Analyst at the University of Minnesota Libraries), Sarah Barsness (Digital Collections Assistant, Minnesota Historical Society) and Nick Connizzo (Digital Archivist, Vermont State Archives).
+* The following colleagues helped improve the profiles from practician's perspective: Carol Kussmann (Digital Preservation Analyst at the University of Minnesota Libraries. Carol did substantial reviews and proofing of the metadata fields), Sarah Barsness (Digital Collections Assistant, Minnesota Historical Society) and Nick Connizzo (Digital Archivist, Vermont State Archives).
 
 * These resources have influenced the profile creation:
 
