@@ -33,7 +33,7 @@ In both screenshots, the letter "R" signifies that that metadata field is requir
 It is worth noting, perhaps, that IARA's accession profile, the generic accession profile or any profile available in Bagger can be used as is, if it meets the user's requirements. Or they can be further customized to fit institutional needs such as enforcing certain metadata, additional fields or to support other document forms (e.g. Audiovisual fields). As Bagger's metadata fields are extensible, a profile can be created to fit any given project. The more profiles available directly in Bagger, the better for the archival community who will have choices. IARA will appreciate comments or suggestions about its or the generic profile sent to [erecords@iara.in.gov](mailto:erecords@iara.in.gov).  
 
 ## How to download and use Bagger's latest version <LATEST>
-Whenever a new version of Bagger is released you can download it from our github repository [here] (https://github.com/LibraryOfCongress/bagger/releases/latest)  ([https://github.com/LibraryOfCongress/bagger/releases/latest] ( https://github.com/LibraryOfCongress/bagger/releases/latest)). You can also watch our repository so that you are notified when there are new releases automatically.
+Whenever a new version of Bagger is released you can download it from our github repository [here] (https://github.com/LibraryOfCongress/bagger/releases/latest)  ([https://github.com/LibraryOfCongress/bagger/releases/latest] ( https://github.com/LibraryOfCongress/bagger/releases/latest)). You can also watch our repository so that you are automatically notified when there are new releases.
 
 ## Feedback and how to contribute
 We always welcome any feedback. Below are some recommended ways to provide feedback and to contribute:
