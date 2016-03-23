@@ -68,7 +68,7 @@ Grimm, S. & Houzanme, T. [Electronic Records Inventory: A CoSA Educational Webin
 
 ##### Resource 6
 Digital Records Pathways: Topics in Digital Preservation: Module 5: From ad hoc to Governed Appraisal Strategies for Gaining Control of Records in Network Drives / InterPARES / ICA, July 2012, Accessed 3/9/16 
-[http://interpares.org/ip3/display_file.cfm?doc=ip3_canada_gs12_module_5_july-2012_DRAFT.pdf ](http://interpares.org/ip3/display_file.cfm?doc=ip3_canada_gs12_module_5_july-2012_DRAFT.pdf )
+[http://interpares.org/ip3/display_file.cfm?doc=ip3_canada_gs12_module_5_july-2012_DRAFT.pdf ](http://interpares.org/ip3/display_file.cfm?doc=ip3_canada_gs12_module_5_july-2012_DRAFT.pdf ). Accessed 3/15/2016
 NB: Some of the wording in this resource were used with permission in the Json profile and drop-down menu.
 
 ##### Further notes on BagIt
