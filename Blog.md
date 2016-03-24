@@ -56,7 +56,7 @@ The following resources have influenced the profile creation:
 Rogers, C. & Tennis, J. [InterPARES 3 Project: General Study 15 – Application Profile for Authenticity Metadata (February 2012)](http://interpares.org/ip3/display_file.cfm?doc=ip3_metadata_application_profiles_final_report.pdf). Accessed 3/9/16 
 
 ##### Topics in Digital Preservation
-Digital Records Pathways: Topics in Digital Preservation: Module 5: From ad hoc to Governed Appraisal Strategies for Gaining Control of Records in Network Drives / InterPARES / ICA, July 2012, Accessed 3/9/16 
+InterPARES & ICA. Digital Records Pathways: Topics in Digital Preservation: Module 5: From ad hoc to Governed Appraisal Strategies for Gaining Control of Records in Network Drives / InterPARES / ICA, July 2012, Accessed 3/9/16 
 [http://interpares.org/ip3/display_file.cfm?doc=ip3_canada_gs12_module_5_july-2012_DRAFT.pdf ](http://interpares.org/ip3/display_file.cfm?doc=ip3_canada_gs12_module_5_july-2012_DRAFT.pdf ). Accessed 3/15/2016
 NB: Some of the wording in this resource were used with permission in the Json profile and drop-down menu.
 
