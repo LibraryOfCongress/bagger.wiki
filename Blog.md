@@ -1,4 +1,4 @@
-#Blog Entries
+# LOC's Bagger Revamped for Digital Records Accession and Authenticity Metadata
 
 ## What is Bagger?
 Bagger is a digital records packaging and validation tool based on the [BagIt Specification](#bagit-specification). A BagIt-compliant tool allows users of BagIt packages to verify that the digital contents in the created or received packages are what they are claimed to be, bitwise. During the bagging process, the digital files are stored in a specific folder. These files and the metadata are hashed to help validate their integrity. The LOC's Bagger is a Graphic User Interface (GUI) based implementation of the BagIt Specification. It works in a wide variety of computing environments such as Windows, Linux and Mac because it is built on Java. Bagger is a much more usable tool by the average computer literate than is a command-line implementation.
