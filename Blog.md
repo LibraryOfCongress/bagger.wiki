@@ -48,7 +48,9 @@ We always welcome any feedback. Below are some recommended ways to provide feedb
 * The generic profile has benefited greatly from the overall framework developed by the InterPARES Trust's prior studies on authenticity and metadata profile in applications. Our sincere thanks to Prof. Luciana Duranti, Corinne Rogers, Joseph T. Tennis (UW), Lyse Rowledge, Kat Timms (LAC), Scott Owens, and the InterPARES Trust Team for the permission to use part of their content, additional resources and useful comments they shared. Their contribution is of conceptual nature.
 * The following colleagues helped improve the profiles from practician's perspective: Carol Kussmann (Digital Preservation Analyst at the University of Minnesota Libraries. Carol did substantial reviews and proofing of the metadata fields), Sarah Barsness (Digital Collections Assistant, Minnesota Historical Society) and Nick Connizzo (Digital Archivist, Vermont State Archives).
 
-* These resources have influenced the profile creation:
+## Resources
+
+The following resources have influenced the profile creation:
 
 ##### Application Profile for Authenticity Metadata
 Rogers, C. & Tennis, J. [InterPARES 3 Project: General Study 15 – Application Profile for Authenticity Metadata (February 2012)](http://interpares.org/ip3/display_file.cfm?doc=ip3_metadata_application_profiles_final_report.pdf). Accessed 3/9/16 
