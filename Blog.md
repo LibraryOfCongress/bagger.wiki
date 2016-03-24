@@ -32,10 +32,10 @@ In both screenshots, the letter "R" signifies that that metadata field is requir
 
 It is worth noting, perhaps, that IARA's accession profile, the generic accession profile or any profile available in Bagger can be used as is, if it meets the user's requirements. Or they can be further customized to fit institutional needs such as enforcing certain metadata, additional fields or to support other document forms (e.g. Audiovisual fields). As Bagger's metadata fields are extensible, a profile can be created to fit any given project. The more profiles available directly in Bagger, the better for the archival community who will have choices. IARA will appreciate comments or suggestions about its or the generic profile sent to [erecords@iara.in.gov](mailto:erecords@iara.in.gov).  
 
-## How to download and use Bagger's latest version <LATEST>
+## How to Download and Use Bagger's Latest Version <LATEST>
 Whenever a new version of Bagger is released you can download it from our github repository [here] (https://github.com/LibraryOfCongress/bagger/releases/latest)  ([https://github.com/LibraryOfCongress/bagger/releases/latest] ( https://github.com/LibraryOfCongress/bagger/releases/latest)). You can also watch our repository so that you are automatically notified when there are new releases.
 
-## Feedback and how to contribute
+## Feedback and How to Contribute
 We always welcome any feedback. Below are some recommended ways to provide feedback and to contribute:
 * The Digital Curation Google Group (https://groups.google.com/d/forum/digital-curation) is an open discussion list that reaches many of the contributors to and users of this open-source project. 
 * For any issues, please open a [github ticket](https://github.com/LibraryOfCongress/bagger/issues/new). 
@@ -72,5 +72,5 @@ Grimm, S. & Houzanme, T. [Electronic Records Inventory: A CoSA Educational Webin
 ##### Bagit Specification
 IETF. [BagIt Specification Version 0.97, Draft 13, of January, 2016](http://tools.ietf.org/html/draft-kunze-bagit-13). Accessed 3/11/16 
 
-##### Further notes on BagIt and Bagger
+## Further Notes on BagIt and Bagger
 The Bagger application, created for the U.S. Library of Congress as a digital records packaging and ingesting tool, is based on the [BagIt Specification, Draft 13, version 0.97](http://tools.ietf.org/html/draft-kunze-bagit-13). BagIt is a "hierarchical file packaging format designed to support disk-based or network-based storage and transfer of arbitrary digital content". According to the specification, a bag consists of a payload (digital files) and tags (metadata) "intended to facilitate and document the storage and transfer of the bag.  "The name, BagIt, is inspired by the "enclose and deposit" method (ENCDEP), sometimes referred to as "bag it and tag it"." Further, the specs indicate that "BagIt is widely used for preserving digital assets originating from different domains". BagIt has been adopted for digital preservation by The Library of Congress, the Dryad Data Repository, NSF DataONE, the Rockefeller Archive Center. It is also used at these universities: Cornell, Purdue, Stanford, Ghent, New York and the University of California. BagIt has been implemented for, or written in Python, Ruby, Java, Perl and PHP. 
