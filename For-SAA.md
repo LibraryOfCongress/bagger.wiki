@@ -3,7 +3,7 @@
 
 _This quick report, geared towards the practitionner, has drawn from an earlier blog titled "Bagger's Enhancements for Digital Accessions" (https://github.com/LibraryOfCongress/bagger/wiki/Blog) prepared for the LOC's The Signal, and/or published on the CoSA/PERTTS portal._ 
 
-## Context and Goals 
+### Context and Goals 
 
 Making a Submission Information Packet (SIP) readily usable in, or ingestable by a preservation system helps with efficiency in the digital preservation workflow. This requires the preservation system's understanding of the SIP created.
 
