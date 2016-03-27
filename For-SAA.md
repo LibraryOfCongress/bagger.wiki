@@ -1,12 +1,13 @@
-Using Bagger for Digital Records Accession
+# IARA's Accession Profile Use In Bagger
 
-(in 600 words or less)
 
-Skeleton:
+_This report has drawn from the an earlier blog titled "Bagger's Enhancements for Digital Accessions" (https://github.com/LibraryOfCongress/bagger/wiki/Blog) prepared for the LOC's The Signal, and/or published in different sources.This SAA version is geared towards the practitioner and provides more background for the use of Bagger at the Indiana Archives and Records Administration._ 
 
-Reference to main blog(Github or Signal), in terms of resources and link
+
 
 IARA's background to Bagger's use - Perspective for AXAEM
+Because the use of a digital records an accession or SIP creation tool has 
+
 
 Initial small project
 
@@ -17,4 +18,3 @@ Project scope expansion to a generic profile
 Benefits for processing.
 
 How to use, participate and create your own profile.
-
