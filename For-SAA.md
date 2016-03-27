@@ -1,7 +1,7 @@
 # IARA's Accession Profile Use In Bagger
 
 
-_This report has drawn from the an earlier blog titled "Bagger's Enhancements for Digital Accessions" (https://github.com/LibraryOfCongress/bagger/wiki/Blog) prepared for the LOC's The Signal, and/or published in different sources.This SAA version is geared towards the practitioner and provides more background for the use of Bagger at the Indiana Archives and Records Administration._ 
+_This report has drawn from an earlier blog titled "Bagger's Enhancements for Digital Accessions" (https://github.com/LibraryOfCongress/bagger/wiki/Blog) prepared for the LOC's The Signal, and/or published in different sources. This SAA version is geared towards the practitioner and provides more background for the use of Bagger at the Indiana Archives and Records Administration._ 
 
 
 
