@@ -7,7 +7,7 @@ _This report has drawn from an earlier blog titled "Bagger's Enhancements for Di
 
 Making the output of a digital records accession or Submission Information Packet (SIP) creation tool readily usable in a preservation system helps achieve an efficient digital preservation workflow. One such benefit is realized with the preservation system understanding of, and ingesting of the SIP created.
 
-In the past, digital records have been accepted as is, hashed and placed in networked storage, with the metadata entered in a separate Microsoft Access Database. IARA is going through a transformation of its records practices and has acquired an open source and integrated records management and digital preservation system --AXAEM. The APPX-based Archival Enterprise Management (AXAEM) is under implementation. When completed, it will be the main accession tool. Until then, or for accessions outside its reach still need done. 
+In the past, digital records have been accepted as is, hashed and placed in networked storage, with the metadata entered in a separate Microsoft Access Database. IARA is going through a transformation of its records practices and has acquired an open source and integrated records management and digital preservation system --AXAEM. The APPX-based Archival Enterprise Management (AXAEM) is under implementation. When completed, it will be the main accession tool. Until then, or for accessions outside its reach, IARA decided to use Bagger. 
 
 AXAEM complies with the BagIt standard and package. Hence, IARA's choice and use of Bagger is aided by the fact its accessions with Bagger can be readily ingested by AXAEM. This will save time, will eliminate work duplication and reduce the silos of records and metadata held in separate locations.
 
