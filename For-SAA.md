@@ -1,7 +1,7 @@
 # IARA's Accession Profile Use In Bagger
 
 
-_This quick report, geared towards the practitionner, has drawn from an earlier blog titled "Bagger's Enhancements for Digital Accessions" (https://github.com/LibraryOfCongress/bagger/wiki/Blog) prepared for the LOC's The Signal, and/or published on the CoSA/PERTTS portal._ 
+_This quick report, geared towards the practitionner, has drawn from an earlier blog titled "Bagger's Enhancements for Digital Accessions" (https://github.com/LibraryOfCongress/bagger/wiki/Bagger's-Enhancements-for-Digital-Accessions) prepared for the LOC's The Signal, and/or published on the CoSA/PERTTS portal._ 
 
 ### Context and Goals 
 
