@@ -23,4 +23,4 @@ To use the [the IARA's specific profile](https://github.com/houzanme1/bagger/blo
 
 If after review, you would like to edit the metadata field requirements, open up the local Json profile in the main Bagger folder using a simple text editor such as Notepad. Change “Required: false” to “Required: true” to make a specific field required.  When finished making edits, save and try to create a new bag by using the profile you just saved. A profile name may be changed to reflect the project type or institution. In that case, the profile name should end with “-profile.json” without the quotes and saved as “All Files (*.*)”. 
 
-For comments or suggestions, send an email to: <erecords@iara.in.gov>. To read the technical and background information on Bagger and these profiles, please refer to the LOC’s Blog here: [[article link placeholder]]([article link placeholder])
+For comments or suggestions, send an email to: <erecords@iara.in.gov>. To read the technical and background information on Bagger and these profiles, please refer to the LOC’s Blog here: [[article link placeholder]]
