@@ -1,5 +1,7 @@
 # IARA's Accession Profile Use In Bagger
 
+By [Tibaut Houzanme](mailto:thouzanme@iara.in.gov?subject=Re:%20IARA's%20Accession%20Profile%20Use%20in%20Bagger%20-%20SAA%20Blog) - Digital Archivist with the Indiana Archives and Records Administration & John Scancella - Information Technology Specialist with the Library of Congress
+
 _This quick report, geared towards the practitioner, has drawn from an earlier blog titled "Bagger's Enhancements for Digital Accessions" ([https://github.com/LibraryOfCongress/bagger/wiki/Bagger's-Enhancements-for-Digital-Accessions](https://github.com/LibraryOfCongress/bagger/wiki/Bagger's-Enhancements-for-Digital-Accessions)) prepared for the Library of Congress’ blog (The Signal)._ 
 
 ### Context  
