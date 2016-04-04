@@ -31,6 +31,12 @@ Below are the profile fields:
 
 ![Figure 2: IARA Profile with Sample Accession Screen (2 of 2)](https://cloud.githubusercontent.com/assets/879085/14188785/3b2bafbc-f758-11e5-9ee0-e001e286c337.JPG)
 
+
+
+[Figure 3: Metadata Fields and Values in the bag-info.txt File after Bag Creation](https://cloud.githubusercontent.com/assets/879085/14188779/3b0e2f14-f758-11e5-8822-af19df0de7dc.JPG)
+
+![Figure 3: Metadata Fields and Values in the bag-info.txt File after Bag Creation](https://cloud.githubusercontent.com/assets/879085/14188779/3b0e2f14-f758-11e5-8822-af19df0de7dc.JPG)
+
 ### Adopting or Adapting Profiles 
 
 To use the [IARA's specific profile](https://github.com/LibraryOfCongress/bagger/blob/master/bagger-business/src/main/resources/gov/loc/repository/bagger/profiles/Digital-Records-Accession-IARA-Indiana-profile.json), its [generic version](https://github.com/LibraryOfCongress/bagger/blob/master/bagger-business/src/main/resources/gov/loc/repository/bagger/profiles/Digital-Records-Accession-Generic-profile.json) or any other profile in Bagger, download the [latest version](https://github.com/LibraryOfCongress/bagger/releases/latest) (as of this writing [2.5.0](https://github.com/LibraryOfCongress/bagger/releases/download/v2.5.0/bagger-2.5.0.zip)). To use a profile in Bagger, select the appropriate profile from the dropdown list when creating a new bag.  This will populate the screen with the required and optional metadata fields associated with the profile. 
