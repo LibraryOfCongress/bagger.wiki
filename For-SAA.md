@@ -27,6 +27,9 @@ Below are the profile fields:
 
 
 
+[Figure 2: IARA Profile with Sample Accession Screen (2 of 2)](https://cloud.githubusercontent.com/assets/879085/14188785/3b2bafbc-f758-11e5-9ee0-e001e286c337.JPG)
+
+![Figure 2: IARA Profile with Sample Accession Screen (2 of 2)](https://cloud.githubusercontent.com/assets/879085/14188785/3b2bafbc-f758-11e5-9ee0-e001e286c337.JPG)
 
 ### Adopting or Adapting Profiles 
 
