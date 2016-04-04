@@ -21,7 +21,10 @@ The two profiles display similar  metadata fields for context (provenance, recor
 
 Below are the profile fields:
 
-![Figure 1: IARA Profile with Sample Accession Screen (1 of 2)]([Figure 1: IARA Profile with Sample Accession Screen (1 of 2)](https://cloud.githubusercontent.com/assets/879085/14188783/3b26f47c-f758-11e5-90f6-c403ca67f3ba.JPG))
+[Figure 1: IARA Profile with Sample Accession Screen (1 of 2)](https://cloud.githubusercontent.com/assets/879085/14188783/3b26f47c-f758-11e5-90f6-c403ca67f3ba.JPG)
+
+![Figure 1: IARA Profile with Sample Accession Screen (1 of 2)](https://cloud.githubusercontent.com/assets/879085/14188783/3b26f47c-f758-11e5-90f6-c403ca67f3ba.JPG)
+
 
 
 
