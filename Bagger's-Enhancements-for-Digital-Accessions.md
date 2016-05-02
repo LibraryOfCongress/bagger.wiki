@@ -77,9 +77,11 @@ Feedbacks are encouraged and below are some recommended ways to provide them and
 ## Resources
 
 **Application Profile for Authenticity Metadata**
+
 InterPARES Trust, Rogers, C., Tennis, J. (February 2012). InterPARES 3 Project: General Study 15 – Application Profile for Authenticity Metadata. Retrieved from http://interpares.org/mwg-internal/de5fs23hu73ds/progress?id=5WuA3LglBa6E2jBjoatNGo_6s8wTPsCABc-lo2Nl9q4,&dl. Accessed 3/9/16
 
 **Topics in Digital Preservation**
+
 InterPARES Trust, ICA. (July 2012). Digital Records Pathways: Topics in Digital Preservation: Module 5: From ad hoc to Governed Appraisal Strategies for Gaining Control of Records in Network Drives. Retrieved from http://interpares.org/ip3/display_file.cfm?doc=ip3_canada_gs12_module_5_july-2012_DRAFT.pdf. Accessed 3/15/2016. NB: Some of the wordings in this resource were used with permission in the Json profile and drop-down menu.
 
 **Packaging Content with Bagger**
@@ -87,11 +89,13 @@ InterPARES Trust, ICA. (July 2012). Digital Records Pathways: Topics in Digital 
 United States Copyright Office (04/12/2012). Packaging Content with Bagger: BaggerForCAD instructions_v4. Retrieved from http://tinyurl.com/z4np5bn. Accessed 2/25/16
 
 **Accession Metadata**
+
 Sarah Barsness et. al. Outline of Elements for an Electronic Records Transfer Form. Retrieved from : https://docs.google.com/document/d/1BhgETgtYYJmpHgvPpHn2uvBm0ogNRF6rXTbBAU0mDdQ/edit?usp=sharing 
 All Digital Objects are Born Digital Objects
 Owens, T. (May 15, 2012). All Digital Objects are Born Digital Objects. Retrieved from http://blogs.loc.gov/digitalpreservation/2012/05/all-digital-objects-are-born-digital-objects/. Accessed 3/1/16
 
 **Electronic Records Inventory**
+
 Houzanme, T., Grimm, S. (June 10, 2014). Electronic Records Inventory: A CoSA Educational Webinar. Retrieved from https://www.statearchivists.org/files/8114/5140/8947/2014-06_SERIWebinarSlides_ERInventory.pdf. Accessed 2/28/16
 
 **Bagit Specification**
