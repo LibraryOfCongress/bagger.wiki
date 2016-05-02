@@ -28,7 +28,7 @@ The Indiana Archives and Records Administration (IARA) prepared a relatively det
 
 
 [Figure 1: IARA Profile with Sample Accession Screen 1 of 2)](http://blogs.loc.gov/digitalpreservation/files/2016/04/bagger1.jpg)
-![illustration](http://blogs.loc.gov/digitalpreservation/files/2016/04/bagger1.jpg)
+![illustration](https://github.com/houzanme1/bagger/blob/master/Bagger_Digital-Records-Accession-IARA-INDIANA-profile_screen-1of2.PNG)
 
 
 
@@ -86,4 +86,3 @@ Bagit Specification
 IETF, Kunze et al. (January 2016). BagIt Specification Version 0.97, Draft 13. Retrieved from http://tools.ietf.org/html/draft-kunze-bagit-13. Accessed 3/11/16          
 Bagger User Guide
 LOC. Bagger User Guide (also supplied with Bagger). Retrieved from https://github.com/LibraryOfCongress/bagger/raw/master/bagger/doc/BaggerUserGuide.doc Accessed 4/8/16                                         
-
