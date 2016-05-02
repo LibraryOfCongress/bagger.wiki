@@ -59,30 +59,43 @@ The Bagger application, created for the U.S. Library of Congress as a digital re
 
 ## How to Download and Use Bagger's Latest Version
 Download Bagger’s [latest version (2.5.0 as of this writing)](https://github.com/LibraryOfCongress/bagger/releases/latest). Future releases can be downloaded from the Library of Congress’ GitHub repository (https://github.com/LibraryOfCongress/bagger/releases/latest). This repository can also be watched (subscribed to), so that new releases can be automatically shared. For basic instructions on how to use Bagger please see the userguide in the Bagger download, in the doc folder.
-Feedback and How to Contribute
+
+
+## Feedback and How to Contribute
 Feedbacks are encouraged and below are some recommended ways to provide them and contribute:
-The Digital Curation Google Group (https://groups.google.com/d/forum/digital-curation) is an open discussion list that reaches many of the contributors to, and users of this open-source project.
-Comments or suggestions on IARA’s profiles are welcome at erecords@iara.in.gov.
-For any issues, please open a GitHub ticket.
-To contact a developer at The Library of Congress please email repo-dev@listserv.loc.gov.
-To contribute to the code, please see our Contributing notice and submit a pull request.
-Credits
-The generic profile has benefited greatly from the overall framework developed by the InterPARES Trust's prior studies on authenticity and metadata profile in applications. Our sincere thanks to Prof. Luciana Duranti, Corinne Rogers, Joseph T. Tennis (UW), Lyse Rowledge, Kat Timms (LAC), Scott Owens, and the InterPARES Trust Team for the permission to use part of their content, additional resources and useful comments they shared. Their contribution is primarily of conceptual nature.
-The following colleagues helped improve the profiles from practitioner’s perspective: Carol Kussmann (Digital Preservation Analyst at the University of Minnesota Libraries), Sarah Barsness (Digital Collections Assistant, Minnesota Historical Society), and Nick Connizzo (Digital Archivist, Vermont State Archives).
-Resources
-Application Profile for Authenticity Metadata
+* The Digital Curation Google Group (https://groups.google.com/d/forum/digital-curation) is an open discussion list that reaches many of the contributors to, and users of this open-source project.
+* Comments or suggestions on IARA’s profiles are welcome at erecords@iara.in.gov.
+* For any issues, please open a GitHub ticket.
+* To contact a developer at The Library of Congress please email repo-dev@listserv.loc.gov.
+* To contribute to the code, please see our Contributing notice and submit a pull request.
+
+
+## Credits
+* The generic profile has benefited greatly from the overall framework developed by the InterPARES Trust's prior studies on authenticity and metadata profile in applications. Our sincere thanks to Prof. Luciana Duranti, Corinne Rogers, Joseph T. Tennis (UW), Lyse Rowledge, Kat Timms (LAC), Scott Owens, and the InterPARES Trust Team for the permission to use part of their content, additional resources and useful comments they shared. Their contribution is primarily of conceptual nature.
+* The following colleagues helped improve the profiles from practitioner’s perspective: Carol Kussmann (Digital Preservation Analyst at the University of Minnesota Libraries), Sarah Barsness (Digital Collections Assistant, Minnesota Historical Society), and Nick Connizzo (Digital Archivist, Vermont State Archives).
+
+## Resources
+
+**Application Profile for Authenticity Metadata**
 InterPARES Trust, Rogers, C., Tennis, J. (February 2012). InterPARES 3 Project: General Study 15 – Application Profile for Authenticity Metadata. Retrieved from http://interpares.org/mwg-internal/de5fs23hu73ds/progress?id=5WuA3LglBa6E2jBjoatNGo_6s8wTPsCABc-lo2Nl9q4,&dl. Accessed 3/9/16
-Topics in Digital Preservation
+
+**Topics in Digital Preservation**
 InterPARES Trust, ICA. (July 2012). Digital Records Pathways: Topics in Digital Preservation: Module 5: From ad hoc to Governed Appraisal Strategies for Gaining Control of Records in Network Drives. Retrieved from http://interpares.org/ip3/display_file.cfm?doc=ip3_canada_gs12_module_5_july-2012_DRAFT.pdf. Accessed 3/15/2016. NB: Some of the wordings in this resource were used with permission in the Json profile and drop-down menu.
-Packaging Content with Bagger
+
+**Packaging Content with Bagger**
+
 United States Copyright Office (04/12/2012). Packaging Content with Bagger: BaggerForCAD instructions_v4. Retrieved from http://tinyurl.com/z4np5bn. Accessed 2/25/16
-Accession Metadata
+
+**Accession Metadata**
 Sarah Barsness et. al. Outline of Elements for an Electronic Records Transfer Form. Retrieved from : https://docs.google.com/document/d/1BhgETgtYYJmpHgvPpHn2uvBm0ogNRF6rXTbBAU0mDdQ/edit?usp=sharing 
 All Digital Objects are Born Digital Objects
 Owens, T. (May 15, 2012). All Digital Objects are Born Digital Objects. Retrieved from http://blogs.loc.gov/digitalpreservation/2012/05/all-digital-objects-are-born-digital-objects/. Accessed 3/1/16
-Electronic Records Inventory
+
+**Electronic Records Inventory**
 Houzanme, T., Grimm, S. (June 10, 2014). Electronic Records Inventory: A CoSA Educational Webinar. Retrieved from https://www.statearchivists.org/files/8114/5140/8947/2014-06_SERIWebinarSlides_ERInventory.pdf. Accessed 2/28/16
-Bagit Specification
-IETF, Kunze et al. (January 2016). BagIt Specification Version 0.97, Draft 13. Retrieved from http://tools.ietf.org/html/draft-kunze-bagit-13. Accessed 3/11/16          
-Bagger User Guide
+
+**Bagit Specification**
+IETF, Kunze et al. (January 2016). BagIt Specification Version 0.97, Draft 13. Retrieved from http://tools.ietf.org/html/draft-kunze-bagit-13. Accessed 3/11/16   
+       
+**Bagger User Guide**
 LOC. Bagger User Guide (also supplied with Bagger). Retrieved from https://github.com/LibraryOfCongress/bagger/raw/master/bagger/doc/BaggerUserGuide.doc Accessed 4/8/16                                         
