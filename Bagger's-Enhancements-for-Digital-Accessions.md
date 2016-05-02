@@ -26,7 +26,10 @@ The Indiana Archives and Records Administration (IARA) prepared a relatively det
 4. **Make automation possible through fields mapping**. By using a consistent and orderly metadata fields in a profile, bags will be created with well structured and predictable metadata sequence and value. This makes it easier to map the bag’s fields, values, or collected information to a preservation system's database fields. Investing in this automation opportunity will likely reduce the data entry time when importing bags into a preservation system. This assumes that the preservation system is either BagIt-compliant already (interoperability benefit), or will be made to effectively know what to do with each part of the bags, each metadata field and the captured values (to be achieved through integration). Following are two screenshots of Bagger with the full list of metadata fields for a sample accession:
 
 
-![Figure 1: IARA Profile with Sample Accession Screen 1 of 2]((http://blogs.loc.gov/digitalpreservation/files/2016/04/bagger1.jpg))
+
+[Figure 1: IARA Profile with Sample Accession Screen 1 of 2)](http://blogs.loc.gov/digitalpreservation/files/2016/04/bagger1.jpg)
+![illustration](http://blogs.loc.gov/digitalpreservation/files/2016/04/bagger1.jpg)
+
 
 
 
