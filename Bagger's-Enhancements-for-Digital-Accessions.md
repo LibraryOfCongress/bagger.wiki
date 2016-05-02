@@ -27,9 +27,9 @@ The Indiana Archives and Records Administration (IARA) prepared a relatively det
 
 
 ![Figure 1: IARA Profile with Sample Accession Screen 1 of 2
-***
-](https://github.com/houzanme1/bagger/blob/master/Bagger_Digital-Records-Accession-IARA-INDIANA-profile_screen-1of2.PNG)
 
+](https://github.com/houzanme1/bagger/blob/master/Bagger_Digital-Records-Accession-IARA-INDIANA-profile_screen-1of2.PNG)
+***
 
 
 ![Figure 2: IARA Profile with Sample Accession Screen 2 of 2
