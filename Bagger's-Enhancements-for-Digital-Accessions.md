@@ -33,7 +33,9 @@ The Indiana Archives and Records Administration (IARA) prepared a relatively det
 
 
 
-![Figure 2: IARA Profile with Sample Accession Screen 2 of 2]((https://github.com/houzanme1/bagger/blob/master/Bagger_Digital-Records-Accession-IARA-INDIANA-profile_screen-2of2.PNG))
+[Figure 2: IARA Profile with Sample Accession Screen 2 of 2)](http://blogs.loc.gov/digitalpreservation/files/2016/04/bagger1.jpg)
+![illustration](https://github.com/houzanme1/bagger/blob/master/Bagger_Digital-Records-Accession-IARA-INDIANA-profile_screen-2of2.PNG)
+
 
 In both screenshots, the letter "R" next to a metadata field means that a value, or the right value must be entered or selected before the bag can be finalized. The drop-down selection marked with "???" indicates, a value can be selected through clicks. Also question marks “???” as a value, or a different value in their place can be used as placeholder that may be found and replaced later with the correct value, if necessary. In IARA’s experience, a single accession may come on multiple storage media/carriers. For that reason, the “records/Medium carrier” field has been repeated five times (arbitrarily) to allow for multiple choices and entries, and can be further expanded. The number of media received, when entered with consistency, can help with easier media count and inventories. Once completed, Bagger also adds, in the bag-info.txt metadata file, the size of the bag in Bytes and in Megabytes. When all the required metadata are entered, and the files added, the bag can be completed. A successful bagging session process will see this message displayed: "Bag Saved Successfully".
 The fictitious metadata values in the first two figures above are for demonstration and include additional metadata such as hash value and file size in the figure  below:
