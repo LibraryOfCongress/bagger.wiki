@@ -55,13 +55,16 @@ To use the [IARA's profile](https://github.com/LibraryOfCongress/bagger/blob/mas
 For detailed instructions on how to edit metadata fields and their obligation level, create a new profile, or change an existing profile to meet the project/institution’s requirements, please refer to the Bagger User Guide in the “doc” folder inside the downloaded Bagger.zip file.
 
 ## Additional Notes on BagIt and Bagger
+
 The Bagger application, created for the U.S. Library of Congress as a digital records packaging and ingesting tool, is based on the [BagIt Specification, Draft 13, version 0.97](http://tools.ietf.org/html/draft-kunze-bagit-13). BagIt is a "hierarchical file packaging format designed to support disk-based or network-based storage and transfer of arbitrary digital content". According to the specification, a bag consists of a payload (digital files) and tags (metadata) "intended to facilitate and document the storage and transfer of the bag”. The name BagIt is inspired by the "enclose and deposit" method (ENCDEP), sometimes referred to as "bag it and tag it". Further, the specs indicate that "BagIt is widely used for preserving digital assets originating from different domains". BagIt has been adopted for digital preservation by The Library of Congress, the Dryad Data Repository, the National Science Foundation DataONE, the Rockefeller Archive Center. BagIt is also used at these universities: Cornell, Purdue, Stanford, Ghent, New York and the University of California. BagIt has been implemented in Python, Ruby, Java, Perl, PHP, and in other programming languages.
 
 ## How to Download and Use Bagger's Latest Version
+
 Download Bagger’s [latest version (2.5.0 as of this writing)](https://github.com/LibraryOfCongress/bagger/releases/latest). Future releases can be downloaded from the Library of Congress’ GitHub repository (https://github.com/LibraryOfCongress/bagger/releases/latest). This repository can also be watched (subscribed to), so that new releases can be automatically shared. For basic instructions on how to use Bagger please see the userguide in the Bagger download, in the doc folder.
 
 
 ## Feedback and How to Contribute
+
 Feedbacks are encouraged and below are some recommended ways to provide them and contribute:
 * The Digital Curation Google Group (https://groups.google.com/d/forum/digital-curation) is an open discussion list that reaches many of the contributors to, and users of this open-source project.
 * Comments or suggestions on IARA’s profiles are welcome at erecords@iara.in.gov.
@@ -80,19 +83,16 @@ Feedbacks are encouraged and below are some recommended ways to provide them and
 
 InterPARES Trust, Rogers, C., Tennis, J. (February 2012). InterPARES 3 Project: General Study 15 – Application Profile for Authenticity Metadata. Retrieved from http://interpares.org/mwg-internal/de5fs23hu73ds/progress?id=5WuA3LglBa6E2jBjoatNGo_6s8wTPsCABc-lo2Nl9q4,&dl. Accessed 3/9/16
 
-**Topics in Digital Preservation**
+**Topics in Digital Preservation & Accession Metadata**
 
-InterPARES Trust, ICA. (July 2012). Digital Records Pathways: Topics in Digital Preservation: Module 5: From ad hoc to Governed Appraisal Strategies for Gaining Control of Records in Network Drives. Retrieved from http://interpares.org/ip3/display_file.cfm?doc=ip3_canada_gs12_module_5_july-2012_DRAFT.pdf. Accessed 3/15/2016. NB: Some of the wordings in this resource were used with permission in the Json profile and drop-down menu.
+* InterPARES Trust, ICA. (July 2012). Digital Records Pathways: Topics in Digital Preservation: Module 5: From ad hoc to Governed Appraisal Strategies for Gaining Control of Records in Network Drives. Retrieved from http://interpares.org/ip3/display_file.cfm?doc=ip3_canada_gs12_module_5_july-2012_DRAFT.pdf. Accessed 3/15/2016. NB: Some of the wordings in this resource were used with permission in the Json profile and drop-down menu.
+* Sarah Barsness et. al. Outline of Elements for an Electronic Records Transfer Form. Retrieved from : https://docs.google.com/document/d/1BhgETgtYYJmpHgvPpHn2uvBm0ogNRF6rXTbBAU0mDdQ/edit?usp=sharing 
+* All Digital Objects are Born Digital Objects
+Owens, T. (May 15, 2012). All Digital Objects are Born Digital Objects. Retrieved from http://blogs.loc.gov/digitalpreservation/2012/05/all-digital-objects-are-born-digital-objects/. Accessed 3/1/16
 
 **Packaging Content with Bagger**
 
 United States Copyright Office (04/12/2012). Packaging Content with Bagger: BaggerForCAD instructions_v4. Retrieved from http://tinyurl.com/z4np5bn. Accessed 2/25/16
-
-**Accession Metadata**
-
-Sarah Barsness et. al. Outline of Elements for an Electronic Records Transfer Form. Retrieved from : https://docs.google.com/document/d/1BhgETgtYYJmpHgvPpHn2uvBm0ogNRF6rXTbBAU0mDdQ/edit?usp=sharing 
-All Digital Objects are Born Digital Objects
-Owens, T. (May 15, 2012). All Digital Objects are Born Digital Objects. Retrieved from http://blogs.loc.gov/digitalpreservation/2012/05/all-digital-objects-are-born-digital-objects/. Accessed 3/1/16
 
 **Electronic Records Inventory**
 
